@@ -13,13 +13,15 @@ See the [README.md](../blob/master/README.md#-Deployment-Requirements).
 
 The heart of this system is the Python interface which facilitates communication between the PLC, spectrum analyzer, ACR9000, and datalogging to a given destination (local, filehost, database, etc.). The front end is built using [tkinter](https://docs.python.org/3/library/tkinter.html#module-tkinter), a python interface to the Tcl/tk toolkit. The plots are generated with Matplotlib using a [TkAgg](https://matplotlib.org/stable/users/explain/figure/backends.html#interactive-backends) backend in order to render on a Tk canvas.
 
-See the Keysight N9040B [User's Reference](https://www.keysight.com/us/en/assets/9018-04666/user-manuals/9018-04666.pdf) for information about the spectrum analyzer's functions and supported SCPI commands.
+The Python front end uses [PyVISA](https://pyvisa.readthedocs.io/en/latest/) to interface with the spectrum analyzer and will operate best with an NI-VISA backend. If there are issues connecting to VISA devices, troubleshoot using NI-VISA and NI MAX as they have better tools for determining if a resource is connected. NI-VISA can also be used to test SCPI commands and functionality in a more lightweight manner than using the terminal. Note that when using both NI-VISA and the Python interface there will be no resource lock between the two, this means that it is possible to generate race conditions (most commonly `Query Unterminated` errors).
+
+See the Keysight N9040B [User's Reference](https://www.keysight.com/us/en/assets/9018-04666/user-manuals/9018-04666.pdf) for more information about the spectrum analyzer's functions and supported SCPI commands.
 
 ## P1AM-100 PLC
 
 The P1AM-100 uses a SAMD21G18 microcontroller and is programmed with the Arduino Framework. The IDE of choice in this repository is [PlatformIO](https://platformio.org/) in VSCode. The P1AM family library can be found [here](https://facts-engineering.github.io/) and should be referenced when making changes to the firmware. Additionally, care should be taken when updating [opcodes](<../blob/master/P1AM-100 PLC/include/opcodes.h>) to also make changes in the [Python declaration](../blob/gui-dev/GUI/opcodes.py).
 
-The basic flow of control in the PLC firmware is to wait for information in the serial buffer, then parse it as it arrives. Opcodes will be expected as a binary string of ASCII characters terminated by a newline character. If the opcode is recognized, the PLC will perform the expected operation and write a response to the serial buffer if necessary.
+The basic flow of control in the PLC firmware is to wait for information in the serial buffer, then parse it as it arrives. Opcodes will be expected as a string of binary ASCII characters terminated by a newline character. If the opcode is recognized, the PLC will perform the expected operation and write a response to the serial buffer if necessary.
 
 ## ACR9000 Motor Controller
 
