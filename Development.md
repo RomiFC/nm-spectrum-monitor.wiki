@@ -29,5 +29,6 @@ No custom programs are loaded or run on the ACR9000, rather serial commands over
 
 - [ACR Command Language Reference](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR_UG1_Command_Ref.pdf)
 - [ACR Programmer's Guide](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR_Programmer_Guide.pdf)
+- [ACR Parameter and Bit Reference](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR_UG2_Parameter_Bit_Ref.pdf)
 - [ACR9000 Hardware Installation Guide](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR9000_HIG.pdf)
 - [Aries User Guide](https://divapps.parker.com/divapps/emn/pdf/Aries/Aries_UG_RevG.pdf)
