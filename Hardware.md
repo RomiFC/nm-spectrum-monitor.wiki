@@ -1,13 +1,8 @@
 ## Contents
 
-1. [Requirements](#requirements)
-2. [Python Front End](#python-front-end)
-3. [P1AM-100 PLC](#p1am-100-plc)
-4. [ACR9000 Motor Controller](#acr9000-motor-controller)
-
-## Requirements
-
-See the [README.md](../blob/master/README.md#-Deployment-Requirements).
+1. [Python Front End](#python-front-end)
+2. [P1AM-100 PLC](#p1am-100-plc)
+3. [ACR9000 Motor Controller](#acr9000-motor-controller)
 
 ## Python Front End
 
