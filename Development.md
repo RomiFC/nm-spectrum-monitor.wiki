@@ -43,7 +43,7 @@ Flow charts displaying the operation of the IO loop threads are shown below.
 flowchart BT
     Idle --> |Manual mode selected|Init
     Init --> |Success|Loop
-    Init --> |Error|Idle
+    Init --> |Exception caught|Idle
     Loop --> |Standby mode selected or exception caught|Idle
 
     subgraph Idle
@@ -115,7 +115,7 @@ flowchart BT
 flowchart BT
     Idle --> |Analyzer Connected|Init
     Init --> |Success|Loop
-    Init --> |Error|Idle
+    Init --> |Exception caught|Idle
     Loop --> |Session closed or exception caught|Idle
 
     subgraph Idle
@@ -169,7 +169,7 @@ flowchart BT
 
         3A([Start])
         3B{Is session open?}
-        3C[Enable Inputs]
+        3C[Enable inputs]
         3D{"`Sweep
         flag issued?`"}
         3E{"`Check
