@@ -29,7 +29,7 @@ Below is an image of the interface with different tkinter frames highlighted to 
 | $$\color{lightgreen}Green$$ | Motor communication and interface | `AziElePlot(FrontEnd)` | `MotorIO` | PySerial | `bearingDisplayLoop` |
 | $$\color{lightblue}Blue$$ | Spectrum analyzer communication and interface | `SpecAn(FrontEnd)` | `VisaIO` | PyVISA | `analyzerDisplayLoop` |
 
-<img src="https://github.com/RomiFC/images/blob/main/RF-DFS/4guiwithboxes.png" width=100% height=100%>
+[[/images/4guiwithboxes.png]]
 
 The classes `AziElePlot` and `SpecAn` are child classes of `FrontEnd` and exist to facilitate I/O to the motor controller and spectrum analyzer, respectively. Each of these classes contain looped threads which constantly query their respective device for information that will be displayed in the widgets. This ensures synchronization between the device and the interface seen by the user and also allows errors to be caught as soon as possible. The PLC, however, does not have a loop thread and so the program will instead wait for a confirmation message after each command is issued. This means there is a greater chance of device/interface desynchronization with the PLC compared to the motor and spectrum analyzer. The `statusMonitor` thread is not actually part of a class and exists at a high level to monitor back end class attributes for connection status and some front end class attributes to keep track of what button the user may have selected.
 
