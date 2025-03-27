@@ -20,7 +20,28 @@ The basic flow of control in the PLC firmware is to wait for information in the 
 
 ## ACR9000 Motor Controller
 
-No custom programs are loaded or run on the ACR9000, rather serial commands over RS-232/RS-485 are used to communicate with the motor controller from the Python interface. For more information about communication with relevant Parker Hannifin products, see the following resources:
+No custom programs are loaded or run on the ACR9000, rather serial commands over RS-232/RS-485 are used to communicate with the motor controller from the Python interface. Due to the relatively long 180ft run between the computer and ACR9000, the RS-485 protocol should be used or the system should be adapted for a different connection such as CANopen or Ethernet.
+
+When wiring the COM1 port on the ACR9000 to the serial lightning protection system, use the DB9 connector pinout table below (also found in the Hardware Installation Guide).
+
+| Signal | Pin |
+| --- | --- |
+| RX485- | 1 |
+| RX232/RX485 | 2 |
+| TX232/TX485- | 3 |
+| TX485+ | 4 |
+| GND | 5 |
+| N/C | 6 |
+| See below | 7 |
+| N/C | 8 |
+| See below | 9 |
+
+| Interface | Pin 9 | Pin 7 |
+| --- | --- | --- |
+| RS-232 | Open | Open|
+| RS-485 full-duplex | GND | GND |
+
+For more information about communication with relevant Parker Hannifin products, see the following resources:
 
 - [ACR Command Language Reference](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR_UG1_Command_Ref.pdf)
 - [ACR Programmer's Guide](https://divapps.parker.com/divapps/emn/pdf/ACR/ACR_Programmer_Guide.pdf)
