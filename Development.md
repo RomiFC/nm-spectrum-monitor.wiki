@@ -15,7 +15,7 @@ See the [README.md](../blob/master/README.md#-Development-Requirements).
 
 This section will walk through how to setup a development environment at the most basic level. If you are an experienced developer, you can likely skip this section.
 
-Firstly, install all of the necessary development requirements and clone the repository. For those completely unfamiliar with Git and how to clone/commit/track changes, see the user guide [here](https://github.com/git-guides). _It is strongly recommended not to ignore this repository and use filehost as a version control system_.
+Firstly, install all of the necessary development requirements and clone the repository. For those completely unfamiliar with Git and how to clone/commit/track changes, see the user guide [here](https://github.com/git-guides). _It is strongly recommended to use this repository and not to use filehost as a version control system_.
 
 Once all requirements are downloaded, clone the repository and use Visual Studio Code to open it as a workspace. Then, create a [virtual environment](https://code.visualstudio.com/docs/python/environments) and install the Python packages necessary for development. When building a release for the program, all installed libraries will be packaged so unnecessary libraries should be uninstalled to prevent bloated executables.
 
