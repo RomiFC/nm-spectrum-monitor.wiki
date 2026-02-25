@@ -15,7 +15,7 @@ In order to use the front-end interface, download the [deployment requirements](
 
 ## How to Use
 
-<img src="https://github.com/RomiFC/images/blob/main/RF-DFS/3gui.png" width=90% height=90%>
+[[/images/3gui.png]]
 
 After starting the program, navigate to ***Options>Configure*** at the top left banner to connect to the appropriate devices/COM ports. The ***Connection Status*** window will let you know if a device is connected, however, it is up to the user to ensure that the correct device has been selected in the ***Configure*** menu. The terminal will output any initialization errors (such as if the wrong device/port is selected).
 

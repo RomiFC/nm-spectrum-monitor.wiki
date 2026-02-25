@@ -12,6 +12,6 @@ Both RF chains utilize MiniCircuits PMA3-14LN+ 50-10000 MHz low noise amplifiers
 
 More information about RFI at the VLA can be found [here](https://science.nrao.edu/facilities/vla/docs/manuals/obsguide/rfi).
 
-<img src="https://github.com/RomiFC/images/blob/main/RF-DFS/1block.png" width=60% height=60%>
+[[/images/1block.png]]
 
-<img src="https://github.com/RomiFC/images/blob/main/RF-DFS/2rfblock.png" width=60% height=60%>
+[[/images/2rfblock.png]]
